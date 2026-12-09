@@ -1,6 +1,6 @@
 # AMID: Anticipatory Map-Structured Imagination for Quadruped Navigation in Dynamic Environments
 
-**Haochen Chai, Meimei Su, Zhenghao Zou, Zheng Pan, Yang Lyu\*, Jianfei Yang**
+**Haochen Chai, Meimei Su, Zhenghao Zou, Zheng Pan, Yang Lyu\*, Shenghai Yuan, Liu Liu, Shao-Wu Zhang**
 
 *Northwestern Polytechnical University (NWPU) · Nanyang Technological University (NTU Singapore) · Shaanxi University of Science & Technology*
 
@@ -27,7 +27,7 @@
 ```bibtex
 @article{chai2026amid,
   title   = {AMID: Anticipatory Map-Structured Imagination for Quadruped Navigation in Dynamic Environments},
-  author  = {Chai, Haochen and Su, Meimei and Zou, Zhenghao and Pan, Zheng and Lyu, Yang and Yang, Jianfei},
+  author  = {Chai, Haochen and Su, Meimei and Zou, Zhenghao and Pan, Zheng and Lyu, Yang and Yuan, Shenghai and Liu, Liu and Zhang, Shao-Wu},
   journal = {arXiv preprint arXiv:XXXX.XXXXX},
   year    = {2026}
 }
